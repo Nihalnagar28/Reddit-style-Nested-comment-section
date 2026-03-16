@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit-style Nested Comments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <h1><span class="reddit-logo">Nihal</span>'s Reddit Post</h1>
+        </header>
+        <section class="demo-post">
+            <div class="post-card">
+                <img src="Nihal.jfif" alt="Lovely Udaipur" class="post-image">
+                <div class="post-caption">Wander often, Wonder always⛰️ #UDAIPUR</div>
+            </div>
+        </section>
+        <section class="comment-section">
+            <form id="new-comment-form" autocomplete="off">
+                <input type="text" id="comment-input" placeholder="Share your thoughts..." required>
+                <button type="submit">Post</button>
+            </form>
+            <div id="comments-section"></div>
+        </section>
+    </div>
+    <footer>
+        <p>Made by <span class="author">Nihal</span></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
